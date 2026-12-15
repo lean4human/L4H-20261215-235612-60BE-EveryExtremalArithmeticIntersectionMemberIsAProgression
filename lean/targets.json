@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "b4ae872d3ee6e5d2aac54ea8238c4ae4eff19921faac20f166cea08dcdf606ac",
       "source": {
-        "revision": "adbf1a38e6a3ac9d251fe716679955cb12503477",
+        "revision": "3f7dafd34aaa278f87bc54ea2332c3abe933d4fc",
         "path": "README.md",
-        "sha256": "1a78a59a57caefb2d3592d32839ec47e36891d9111952091fc6f497a70d803b6",
+        "sha256": "15f3c321c2401bb891336ce406bef3d3a3e5570519826ebe996ced7835938d1e",
         "authors": [
           "Miklós Simonovits",
           "Vera T. Sós"
