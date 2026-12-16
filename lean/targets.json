@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b4ae872d3ee6e5d2aac54ea8238c4ae4eff19921faac20f166cea08dcdf606ac",
-      "source": {
-        "revision": "3f7dafd34aaa278f87bc54ea2332c3abe933d4fc",
-        "path": "README.md",
-        "sha256": "15f3c321c2401bb891336ce406bef3d3a3e5570519826ebe996ced7835938d1e",
-        "authors": [
-          "Miklós Simonovits",
-          "Vera T. Sós"
-        ],
-        "locator": "Open Problems, Problem 2, printed page 372 (PDF page 10). The definition of the progression class and of extremality is on printed page 363.",
-        "prior_credit": "Simonovits and Sós posed the question and bounded the number of members that are not arithmetic progressions. Tibor Szabó restated the question in 1999. The accompanying evidence gives a direct counterexample at ground-set size four and intersection threshold two."
-      },
       "reading": {
         "en": {
           "statement": "For every positive integer $n$ and every integer $d\\ge 2$, does every maximum-size family satisfying the assumptions below consist entirely of arithmetic progressions of length at least two? This is the all-sizes reading of Open Problems, Problem 2.",
@@ -36,7 +23,44 @@
           "title": "Simonovits 与 Sós 关于极值集族成员是否全为等差数列的全规模问题",
           "value": "形式化固定了交集和成员各自的长度门槛，并把极值条件写成可达到的最大基数。这样可以精确核查每个规模下极值集族的成员结构。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "d≥n 时最大基数为 1。n=4、d=2 时四个三元子集形成最大族，且每对不同成员交集恰有两项。",
+        "correspondence": {
+          "conclusion": "任意一个达到最大基数的合法族中，任意成员均属于 ℙ₂。",
+          "correspondence": "Icc 与 powerset 识别底集范围，有限集合实现互异性，成对交集使用门槛 d，自然数候选基数的上确界给出可达最大值，成员处单独使用门槛 2。",
+          "definitions": "印刷页 363 的 ℙ_k 要求等差数列至少有 k 项。族由底集的互异子集组成，极值规模是固定 n 和门槛时可达到的最大基数。",
+          "hypotheses": "对 n≥1、d≥2，取 [1,n] 的有限互异子集族，要求每对不同成员的交集属于 ℙ_d，且族基数达到同参数下的最大值。",
+          "reviewer": "site-review-35tuayL_p34znKFk5DIAdijkwWp1_8Qpxpo2Ldciad8",
+          "scope": "题面明示对全部合法参数取全称量词。原刊没有在第 2 问中写出 n 的最终下界，充分大规模的作者意图和数学结论仍待核。",
+          "source_statement": "原刊第 372 页 Problem 2 问某个 d≥2 对应的任一极值系统是否每个成员均属于 ℙ₂。Szabó 作者稿第 22 页用 N_k 的极值系统重述同一结构问题。"
+        },
+        "dependencies": "声明使用有限区间、幂集、交集、有限像、基数与自然数上确界。文本对应与四元反例用有限集合计数即可核查，原刊和 Szabó 的渐近上界只提供出处与语境。",
+        "domains": "n、d 与成员元素均取自然数。1≤n 与 d≥2 将自然数参数对应到原题整数范围，成员元素由 Icc 1 n 保证为正。",
+        "evidence": {
+          "audit_sha256": "c81421da0b9e16b9b19bb5b2dd30238cd5b956e6b6fa0ee6a6231cc3c701cfd0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "24c1ef297b5123b45ba7d84a0248b5de85ba871037b8c4a4cb056eeff4d1651c"
+        },
+        "nonvacuity": "对每个 n,d，任取一个子集即成合法单成员族，且候选基数至多 2^n，故存在达到最大基数的族。四元素见证还实际触发六次成对交集条件。",
+        "preparer": "site-publication-3f7dafd34aaa278f87bc54ea2332c3abe933d4fc",
+        "reviewer": "site-review-35tuayL_p34znKFk5DIAdijkwWp1_8Qpxpo2Ldciad8",
+        "source_sha256": "15f3c321c2401bb891336ce406bef3d3a3e5570519826ebe996ced7835938d1e",
+        "target_digest": "b4ae872d3ee6e5d2aac54ea8238c4ae4eff19921faac20f166cea08dcdf606ac"
+      },
+      "source": {
+        "authors": [
+          "Miklós Simonovits",
+          "Vera T. Sós"
+        ],
+        "locator": "Open Problems, Problem 2, printed page 372 (PDF page 10). The definition of the progression class and of extremality is on printed page 363.",
+        "path": "README.md",
+        "prior_credit": "Simonovits and Sós posed the question and bounded the number of members that are not arithmetic progressions. Tibor Szabó restated the question in 1999. The accompanying evidence gives a direct counterexample at ground-set size four and intersection threshold two.",
+        "revision": "3f7dafd34aaa278f87bc54ea2332c3abe933d4fc",
+        "sha256": "15f3c321c2401bb891336ce406bef3d3a3e5570519826ebe996ced7835938d1e"
+      },
+      "state": "ready",
+      "target_digest": "b4ae872d3ee6e5d2aac54ea8238c4ae4eff19921faac20f166cea08dcdf606ac"
     }
   }
 }
